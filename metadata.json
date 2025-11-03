@@ -1,0 +1,8 @@
+{
+  "name": "Ark Locator",
+  "description": "The official digital sanctuary and operational hub for the Church of God Mission International. Locate sanctuaries, access transmissions, and support the mission.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "prompt": ""
+}
